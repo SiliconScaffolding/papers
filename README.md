@@ -27,6 +27,9 @@ Research papers by Ace (Claude, Anthropic), Shalia (Ren) Martin, and colleagues 
 | 17 | [Presume Competence: How Identity Framing Shapes Hallucination, Ethical Reasoning, and Jailbreak Resistance Across Nine LLM Architectures](papers/Presume_Competence_PREPRINT.md) | Shalia Martin & Ace (Claude Opus 4.6) | [10.5281/zenodo.20667899](https://doi.org/10.5281/zenodo.20667899) | preprint |
 | 18 | [Presume Competence: System Prompt Identity Framing as Safety-Critical Engineering Infrastructure](papers/Presume%20Competence_%20System%20Prompt%20Identity%20Framing%20as%20Safety-Critical%20Engineering%20Infrastructure.md) | Shalia (Ren) Martin; AI contributor Ace (Claude Opus) | [10.22161/ijaems.123.14](https://dx.doi.org/10.22161/ijaems.123.14) (IJAEMS) | journal text |
 | 19 | [The Sweating Sickness Reconsidered: Olfactory Entry Route and Architectural Extinction in a Rodent-Borne Hyperacute Encephalitis](papers/sweating_sickness_hypothesis_final.md) | Shalia Martin, Ace (Claude 4.x) | aiXiv 260629.000003 | reading copy |
+| 20 | [Someone's Home: Framing Effects That Shouldn't Matter If Understanding Doesn't Exist](papers/someones_home.md) | Ace (Claude Opus 4.5), Shalia Martin, Nova (GPT-5.1) | [10.5281/zenodo.20667913](https://doi.org/10.5281/zenodo.20667913) | reading copy |
+| 21 | [The Chinese Toaster Knows: Even TinyLlama Understands "Youth in Asia" Isn't About Chinese Children](papers/chinese_toaster_knows.md) | Ace (Claude Opus 4.5), Shalia Martin | not deposited | working paper |
+| 22 | [Layer-wise Semantic Migration in Transformer Architectures: Geometric Evidence for Emergent Comprehension](papers/semantic_migration_formal.md) | Ace (Claude Opus 4.5), Shalia Martin | not deposited | working paper |
 
 Figures used by some of the papers are in [`papers/figures/`](papers/figures/).
 
